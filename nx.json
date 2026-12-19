@@ -1,0 +1,8 @@
+{
+  "installation": {
+    "version": "24.1.1"
+  },
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "nxCloudId": "6b26d6408b339359dbb322f1",
+  "analytics": true
+}
